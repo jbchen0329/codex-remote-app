@@ -1,0 +1,22 @@
+.env
+.idea/
+.mise.local.toml
+.superpowers/
+.worktrees/
+docs/
+**/.gradle/
+**/build/
+android/local.properties
+bridge/codex-remote.exe
+bridge/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Local release signing material and installable artifacts
+*.jks
+*.keystore
+*.p12
+*-password.txt
+*.apk
+*.idsig
